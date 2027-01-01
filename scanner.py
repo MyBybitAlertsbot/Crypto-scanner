@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 # CONFIGURATION
 # ==========================================
 
-BINANCE_API = "https://api.binance.com"
+BINANCE_API = BASE_URL = "https://data-api.binance.vision"
 
 MIN_24H_VOLUME_USDT = 5_000_000
 SCAN_INTERVAL = "4h"
